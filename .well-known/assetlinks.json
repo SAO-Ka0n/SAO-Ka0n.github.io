@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.saoka0n.adaygiven",
+      "sha256_cert_fingerprints": [
+        "9E:C7:43:83:AD:9A:C0:75:2D:A6:66:6E:1E:EE:02:07:CA:AA:BD:EA:B5:40:9C:32:FD:A4:7C:72:B1:87:E9:49"
+      ]
+    }
+  }
+]
